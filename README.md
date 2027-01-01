@@ -8,7 +8,7 @@ I'm a Computer Applications student passionate about building intuitive, beautif
 - 🎨 Exploring UI/UX design and prototyping with Figma.
 - 🛠️ Building projects to turn what I learn into something real.
 - 🌱 Improving my problem-solving skills and exploring software architecture.
-- 🚀 Connecting with the iOS developer community and learning from fellow builders.
+- 🍎 Connecting with the iOS developer community and learning from fellow builders.
 
 ### ⚡ Tech Stack
 
